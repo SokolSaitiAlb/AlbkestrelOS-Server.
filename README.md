@@ -66,7 +66,7 @@ AlbkestrelOS applications
      Web Dashboard
 ```
 
-See [Architecture](docs/ARCHITECTURE.md), [Research Plan](docs/RESEARCH_PLAN.md), and [API Integration Contracts](docs/INTEGRATION_CONTRACTS.md).
+See [Architecture](docs/ARCHITECTURE.md), [Research Plan](docs/RESEARCH_PLAN.md), [API Integration Contracts](docs/INTEGRATION_CONTRACTS.md), and the [OpenCode Go Execution Guide](docs/OPENCODE_EXECUTION_GUIDE.md).
 
 ## Technology direction (provisional)
 
